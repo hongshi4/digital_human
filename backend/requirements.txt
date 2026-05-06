@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+edge-tts
+aiofiles
+openai
+python-dotenv
+pyjwt
+httpx
+dashscope
+python-multipart

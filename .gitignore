@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Backend local config and generated media
+/backend/.env
+/backend/static/*.mp3
+/backend/static/*.wav
+/backend/static/*.m4a
+/backend/static/*.aac
+/backend/static/*.pcm
+
+# Frontend dependencies and build output
+/frontend/node_modules/
+/frontend/dist/
+
+# Large runtime asset packages
+/duix_assets/*.zip
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
